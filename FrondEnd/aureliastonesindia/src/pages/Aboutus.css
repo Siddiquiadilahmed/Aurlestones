@@ -1,0 +1,117 @@
+/* Top Contact Bar */
+.top-bar {
+  background-color: #1e1e1e;  /* dark blackish */
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 60px;
+  font-size: 0.9rem;
+}
+
+.top-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.top-left i {
+  font-size: 1rem;
+  color: #fff;
+}
+
+.top-right {
+  font-size: 0.9rem;
+  color: #d1f1ff;  /* soft highlight color */
+}
+
+/* Announcement Bar */
+.announcement-bar {
+  background-color: #f3e9df; /* light beige like your screenshot */
+  color: #2b2b2b;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 6px 0;
+  border-bottom: 1px solid #e2d7cd;
+}
+
+.announcement-bar marquee {
+  white-space: nowrap;
+}
+.call{
+    padding: 0.5px;
+    background-color: rgb(0, 0, 0);
+    color: white
+}
+/* Import Google Fonts for elegant typography */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+.about-us-container {
+  max-width: 900px; /* Adjust based on desired content width */
+  margin: 80px auto; /* Center the container and add vertical spacing */
+  padding: 0 20px; /* Add some horizontal padding for smaller screens */
+  color: #333; /* Dark gray for readability */
+  line-height: 1.6;
+  font-family: 'Open Sans', sans-serif; /* Clean sans-serif for body text */
+}
+
+.about-us-heading {
+  font-family: 'Playfair Display', serif; /* Elegant serif for main heading */
+  font-size: 3em; /* Larger size for the main heading */
+  font-weight: 700; /* Bold for prominence */
+  text-align: center; /* Center alignment as seen in the image */
+  margin-bottom: 60px; /* Space below the main heading */
+  color: #222; /* Slightly darker for headings */
+}
+
+.about-us-intro {
+  font-size: 1.1em;
+  margin-bottom: 50px; /* Space after the introductory paragraph */
+  text-align: left; /* Aligned left */
+}
+
+.section-heading {
+  font-family: 'Playfair Display', serif; /* Elegant serif for section headings */
+  font-size: 1.8em; /* Size for sub-headings */
+  font-weight: 700;
+  margin-top: 40px; /* Space above each section heading */
+  margin-bottom: 20px; /* Space below section heading */
+  color: #222;
+  text-align: left;
+}
+
+.section-content {
+  font-size: 1em;
+  margin-bottom: 30px; /* Space after each content paragraph */
+  text-align: left;
+}
+
+/* Optional: Add a subtle background color to match the image's overall light tone */
+body {
+  background-color: #fcfaf7; /* A very light off-white/cream color */
+}
+
+/* Basic responsiveness for smaller screens */
+@media (max-width: 768px) {
+  .about-us-heading {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+  }
+  .section-heading {
+    font-size: 1.5em;
+  }
+  .about-us-container {
+    margin: 40px auto;
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-us-heading {
+    font-size: 2em;
+    margin-bottom: 30px;
+  }
+  .section-heading {
+    font-size: 1.3em;
+  }
+}

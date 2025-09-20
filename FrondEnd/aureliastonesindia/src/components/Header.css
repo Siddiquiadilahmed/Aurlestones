@@ -1,0 +1,357 @@
+/* Import Google Fonts for elegant typography */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+/* Base styling for the body */
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #fcfaf7; /* Light cream background */
+  color: #333;
+}
+
+/* --- Header/Navbar Styling --- */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Space out logo, nav, right-links */
+  align-items: center;
+  padding: 20px 40px; /* Ample padding on sides */
+  background-color: #ffffff; /* White background for the navbar itself */
+  border-bottom: 1px solid #eee; /* Subtle separator line below navbar */
+  position: relative;
+  z-index: 1000; /* Ensure navbar is above other content */
+}
+
+/* Logo Section */
+.logo {
+  display: flex;
+  align-items: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8em;
+  font-weight: 700;
+  color: #333; /* Dark color for brand name */
+  text-decoration: none;
+}
+
+.logo .logo-icon { /* Styling for the logo icon from your JSX */
+  margin-right: 8px;
+  font-size: 1.2em;
+  color: #333; /* Ensure icon color matches text */
+}
+
+.logo span {
+    color: #333; /* Ensure text color is dark */
+}
+
+
+/* Main Navigation Links Container */
+.nav-links {
+  display: flex;
+  justify-content: center; /* Center the navigation items */
+  flex-grow: 1; /* Allows nav to take available space */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px; /* Space between main navigation items */
+}
+
+/* Nav Item Wrapper (for hover and active state management) */
+.nav-item {
+  position: relative; /* Essential for mega menu / active underline positioning */
+}
+.nav-item:hover {
+  text-decoration: underline;
+}
+/* Individual Nav Link Styling */
+.nav-links .nav-link {
+  color: #555; /* Slightly lighter color for nav links */
+  text-decoration: none;
+  font-size: 1em;
+  font-weight: 400;
+  padding: 10px 0; /* Vertical padding, horizontal handled by gap on parent */
+  display: flex;
+  align-items: center;
+  transition: color 0.3s ease;
+  position: relative; /* For the active underline */
+  white-space: nowrap; /* Prevent wrapping of nav text */
+}
+
+.nav-links .nav-link:hover {
+  color: #000; /* Darker on hover */
+}
+
+.nav-links .nav-icon { /* Styling for react-icons */
+  margin-right: 8px; /* Space between icon and text */
+  font-size: 1.1em;
+}
+
+/* Active Nav Link Styling (applies to the currently active item) */
+.nav-links .nav-link.active-nav-link {
+  color: #000; /* Darker text for active item */
+  font-weight: 600; /* Slightly bolder */
+  position: relative; /* Ensure ::after pseudo-element works */
+}
+
+.nav-links .nav-link.active-nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px; /* Adjust as needed for underline position */
+  height: 2px; /* Underline thickness */
+  background-color: #333; /* Dark underline color */
+}
+
+
+/* --- Mega Menu Content Wrapper (for positioning below the header) --- */
+.mega-menu-content-wrapper {
+  position: absolute; /* Position relative to the body/viewport */
+  top: 96px; /* Adjust this value to be exactly below your header's height */
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center; /* Center the mega-menu itself */
+  z-index: 990; /* Below navbar, but above other page content */
+  background-color: #fcfaf7; /* Matches body background to avoid showing through */
+}
+
+/* --- Mega Menu Styling for Gemstones (precisely matched to Image 1) --- */
+.mega-menu {
+  width: 750px; /* Fixed width from your original CSS, matches image well */
+  background: #fdf9f5; /* Light cream background, slightly darker than body */
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1); /* Subtle shadow from your CSS */
+  display: flex; /* Arrange columns side-by-side */
+  justify-content: space-between;
+  padding: 30px 40px; /* Ample padding as seen in image */
+  white-space: normal; /* Allow text to wrap within columns */
+  border-radius: 0 0 5px 5px; /* Optional: rounded corners at bottom */
+}
+
+.mega-column {
+  width: 30%; /* Your defined width */
+  flex-shrink: 0; /* Prevent columns from shrinking too much */
+}
+
+.mega-column h4 {
+  font-family: 'Playfair Display', serif; /* Elegant serif for headings */
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 15px; /* Space below heading */
+  color: #222; /* Darker text for headings */
+  text-transform: uppercase; /* Match casing from image */
+  border-bottom: 1px solid #eee; /* Subtle separator below heading */
+  padding-bottom: 5px;
+}
+
+.mega-column ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mega-column li {
+  margin-bottom: 10px; /* Spacing between list items */
+  font-size: 0.95rem;
+  color: #555; /* Slightly lighter text color for list items */
+  cursor: pointer;
+  line-height: 1.3; /* Improve readability */
+}
+
+.mega-column li:hover {
+  /* text-decoration: underline; */
+  color: #000; /* Darker on hover */
+}
+/* --- Right Links --- */
+.right-links {
+  display: flex;
+  gap: 20px; /* Space between right-aligned links */
+}
+
+.right-links a {
+  color: #555;
+  text-decoration: none;
+  font-size: 0.9em;
+  transition: color 0.3s ease;
+}
+
+.right-links a:hover {
+  color: #000;
+}
+
+
+/* --- Rudraksha Product Grid (for Image 2) --- */
+.rudraksha-list-container {
+    padding: 40px; /* Padding around the content area */
+    max-width: 1200px; /* Max width for content alignment */
+    margin: 0 auto; /* Center the content */
+    background-color: #fcfaf7; /* Ensures background matches body */
+}
+
+.rudraksha-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 columns as seen in Image 2 */
+    gap: 30px 20px; /* Vertical and horizontal gap between items */
+}
+
+.rudraksha-item {
+    display: flex; /* To align icon and text horizontally */
+    align-items: center;
+    gap: 10px; /* Space between the icon and the name */
+    font-size: 1em;
+    color: #333; /* Darker text color */
+}
+
+.rudraksha-item img { /* Assuming these are the small rudraksha images */
+    width: 24px; /* Size of the small rudraksha images */
+    height: 24px;
+    object-fit: contain; /* Ensure image fits without distortion */
+}
+
+.rudraksha-item span {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+}
+
+
+/* --- Responsive adjustments --- */
+@media (max-width: 1200px) {
+  .navbar {
+    padding: 20px 25px;
+  }
+  .nav-links {
+    gap: 20px;
+  }
+  .mega-menu-content-wrapper {
+      top: 86px; /* Adjust if header height changes */
+  }
+  .mega-menu {
+    width: 650px;
+    padding: 25px 30px;
+  }
+  .mega-column {
+    width: 31%;
+  }
+  .rudraksha-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+  .nav-links .nav-link {
+    padding: 10px 8px;
+  }
+  .mega-menu-content-wrapper {
+      top: 76px; /* Adjust for smaller header */
+  }
+  .mega-menu {
+    width: 90vw;
+    max-width: 600px;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px 20px;
+  }
+  .mega-column {
+    flex: 1 1 45%;
+    min-width: 150px;
+  }
+  .mega-column:last-child {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+  .rudraksha-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .logo, .right-links {
+    flex-basis: 100%;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  .nav-links {
+    order: 3;
+    flex-basis: 100%;
+    margin-top: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  .mega-menu-content-wrapper {
+      top: 60px; /* Adjust for stacked header */
+  }
+  .mega-menu {
+    flex-direction: column;
+    padding: 10px;
+  }
+  .mega-column {
+    width: 100%;
+    align-items: center;
+  }
+  .mega-column h4 {
+    text-align: center;
+    width: 100%;
+  }
+  .mega-column ul li {
+    text-align: center;
+  }
+  .rudraksha-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.5em;
+  }
+  .navbar {
+    padding: 10px 15px;
+  }
+  .right-links a, .nav-links .nav-link {
+    font-size: 0.85em;
+  }
+  .rudraksha-grid {
+    grid-template-columns: repeat(1, 1fr); /* Single column on very small mobile */
+    gap: 10px;
+  }
+  .rudraksha-item {
+    justify-content: center; /* Center items when single column */
+  }
+}
+/* Add to your Header.css file */
+
+.nav-dropdown-container {
+  position: relative; /* This is key to positioning the dropdown */
+}
+
+.mega-menu-content-wrapper {
+  position: absolute;
+  top: 100%;
+  left: 30%; /* Moves the box's left edge to the center of its parent */
+  transform: translateX(-25%); /* Moves the box back by half of its own width */
+  z-index: 10;
+  width: 1000px;
+  /* Other styles (padding, etc.) can be kept */
+}
+
+
+
+.rudraksha-list-container {
+  position: absolute;
+  top: 100%;
+  left: 30%; 
+  transform: translateX(-40%); 
+  z-index: 10;
+  max-width: 1000px;
+  box-shadow: #333;
+}
+

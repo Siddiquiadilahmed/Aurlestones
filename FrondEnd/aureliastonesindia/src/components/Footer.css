@@ -1,0 +1,311 @@
+/* Using a general wrapper to contain the footer and the floating icon */
+.footer-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* This is the main styled container for the footer content */
+.footer-container {
+  background-color: #eee0b4;
+  color: #5C5C5C;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  padding: 50px 60px 20px 60px;
+  border-top: 1px solid #EAE8E1;
+}
+
+/* Main 4-column layout */
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #DBD8D1;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-logo {
+  width: 120px;
+  margin-bottom: 25px;
+}
+
+/* Column titles */
+.footer-column h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.footer-column p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Link styles */
+.footer-links,
+.footer-links-special {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+}
+
+.footer-links li,
+.footer-links-special li {
+  margin-bottom: 15px;
+}
+
+.footer-links a,
+.footer-links-special a {
+  color: #5C5C5C;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+/* Special styling for the first column's links */
+.footer-links-special a {
+  text-decoration: underline;
+  text-decoration-color: #DCD9D2;
+  text-underline-offset: 4px;
+}
+
+.footer-links a:hover,
+.footer-links-special a:hover {
+  color: #000;
+}
+
+/* Newsletter form styles */
+.newsletter-form {
+  margin-top: 15px;
+}
+
+.newsletter-form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #DBD8D1;
+  background-color: #F5F3ED;
+  font-size: 14px;
+  margin-bottom: 15px;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+.newsletter-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.newsletter-form button:hover {
+  background-color: #000;
+}
+
+/* Social media icons */
+.footer-social {
+  display: flex;
+  justify-content: center;   /* center align */
+  gap: 25px;
+  margin: 30px 0;
+}
+
+.footer-social a {
+  color: #5C5C5C;
+  width: 28px;
+  height: 28px;
+  transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+  color: #000;
+}
+
+/* Bottom bar with copyright and payment icons */
+.footer-bottom {
+  display: flex;
+  flex-direction: column;   /* stack vertically */
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 1px solid #DBD8D1;
+  text-align: center;
+}
+
+.copyright {
+  font-size: 13px;
+  color: #666;
+}
+
+/* Payment icons */
+.payment-icons {
+  display: flex;
+  justify-content: center;   /* center align */
+  align-items: center;
+  flex-wrap: wrap;           /* wrap in small screen */
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.payment-icons img {
+  width: 50px;      /* uniform width */
+  height: 30px;     /* uniform height */
+  object-fit: contain;
+}
+
+/* Floating WhatsApp Icon */
+.whatsapp-float {
+  position: fixed;
+  width: 50px;
+  height: 50px;
+  bottom: 25px;
+  left: 25px;
+  background-color: #25D366;
+  color: #FFF;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 30px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.whatsapp-float svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .footer-main {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .footer-column {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .newsletter-form input,
+  .newsletter-form button {
+    font-size: 14px;
+  }
+
+  .payment-icons {
+    gap: 10px;
+  }
+}
+.subscribe-box {
+  background-color: #eee0b4; /* parent div ka color */
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.subscribe-btn {
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: white;   /* normal state */
+  border: 2px solid black;
+  color: black;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.subscribe-box .subscribe-btn:hover {
+  background-color: inherit; /* parent div ka color le lega */
+  border: 2px solid black;   /* black border rahega */
+  color: black;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2); /* box look */
+}
+/* Floating Button */
+#chat-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+#chat-button img {
+  width: 35px;
+  height: 35px;
+}
+
+/* Popup Box */
+#chat-popup {
+  display: none;
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 300px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  z-index: 1000;
+}
+
+/* Header */
+.chat-header {
+  background: #075e54;
+  color: white;
+  padding: 10px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.chat-header span:last-child {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Body */
+.chat-body {
+  padding: 20px;
+  text-align: center;
+}
+.chat-body p {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+#chat-now-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #25d366;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+#chat-now-btn:hover {
+  background: #1ebe5a;
+}

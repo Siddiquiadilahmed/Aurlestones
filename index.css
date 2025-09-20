@@ -1,0 +1,22 @@
+#shopify-section-template--17084021801147__multi-column {
+      --multi-column-gap: 1.5rem;
+      --multi-column-column-width: 53vw;
+      --multi-column-grid: auto / auto-flow var(--multi-column-column-width);
+      --multi-column-content-alignment: safe center;
+    }
+
+    @media screen and (min-width: 700px) {
+      #shopify-section-template--17084021801147__multi-column {
+        --multi-column-columns-per-row: 2;
+        --multi-column-column-width: 38vw;
+      }
+    }
+
+    @media screen and (min-width: 999px) {
+      #shopify-section-template--17084021801147__multi-column {
+        --multi-column-gap: 1.875rem;
+        --multi-column-columns-per-row: 10;
+        --multi-column-column-width: calc(100% / var(--multi-column-columns-per-row) - var(--multi-column-gap) * ((var(--multi-column-columns-per-row) - 1) / var(--multi-column-columns-per-row)));
+        --multi-column-grid: auto / repeat(auto-fit, var(--multi-column-column-width));
+      }
+    }

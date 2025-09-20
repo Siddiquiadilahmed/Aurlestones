@@ -1,0 +1,96 @@
+/* --- General Container & Fonts --- */
+.page-container {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: #333;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* --- FAQ Section --- */
+.faq-section {
+  width: 100%;
+  margin-bottom: 80px; /* Space between FAQ and Press section */
+}
+
+.faq-item {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 15px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: background-color 0.2s ease;
+}
+
+/* Style for the open question, as shown in the image */
+.faq-question.open {
+  border: 1px solid #ccc;
+  border-bottom: none; /* Hide bottom border when the answer is shown */
+}
+
+.faq-icon {
+  color: #555;
+}
+
+/* --- FAQ Answer Styling & Animation --- */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out, padding 0.4s ease-out;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.faq-answer.open {
+  max-height: 200px; /* Adjust if your answers are longer */
+  padding: 0 15px 20px 15px;
+  border: 1px solid #ccc;
+  border-top: none;
+}
+
+.faq-answer p {
+  margin: 0;
+}
+
+/* --- Press Brand Section --- */
+.press-section {
+  text-align: center;
+}
+
+.press-title {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #555;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.press-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 90px; /* Space between logos */
+}
+
+.press-logos img {
+  max-height: 80px; /* Keeps logos looking uniform */
+  max-width: 160px;
+  
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+  .press-logos {
+    gap: 30px;
+  }
+  .press-logos img {
+    max-height: 30px;
+  }
+}
